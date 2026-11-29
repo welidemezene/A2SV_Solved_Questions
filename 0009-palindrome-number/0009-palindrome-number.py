@@ -1,10 +1,4 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        s = str(x)
-        check = s[::-1]
-       
-        if check == s:
-            return True
-        else:
-            return False    
-        
+        return str(x) == str(x)[::-1]  # Compare original string with reversed version
+
