@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/welidemezene/leetcode_algorithm_problem/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/welidemezene/leetcode_algorithm_problem/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/welidemezene/leetcode_algorithm_problem/tree/master/0085-maximal-rectangle) |
@@ -595,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/welidemezene/leetcode_algorithm_problem/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/welidemezene/leetcode_algorithm_problem/tree/master/0268-missing-number) |
@@ -890,6 +892,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0022-generate-parentheses) |
 | [0077-combinations](https://github.com/welidemezene/leetcode_algorithm_problem/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0078-subsets) |
 | [0797-all-paths-from-source-to-target](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0797-all-paths-from-source-to-target) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
 ## Design
