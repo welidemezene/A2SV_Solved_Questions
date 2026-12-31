@@ -985,4 +985,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0023-merge-k-sorted-lists) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/welidemezene/A2SV_Solved_Questions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
